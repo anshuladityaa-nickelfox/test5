@@ -1,0 +1,27 @@
+.header {
+  @apply flex justify-between items-center py-4;
+}
+
+.headerLogo {
+  @apply text-3xl font-bold;
+}
+
+.headerNav {
+  @apply flex gap-4;
+}
+
+.headerNavItem {
+  @apply text-lg font-medium;
+}
+
+.headerNavItem:hover {
+  @apply text-blue-500;
+}
+
+.headerButton {
+  @apply bg-blue-500 text-white px-4 py-2 rounded;
+}
+
+.headerButton:hover {
+  @apply bg-blue-700;
+}
